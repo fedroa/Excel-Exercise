@@ -1,0 +1,25 @@
+:root{--bg:#f6f7f5;--card:#fff;--tx:#1d2521;--mu:#66726b;--bd:#d8ddd9;--ac:#217346;--ac2:#e3f2ea;--hd:#eef1ee}
+@media(prefers-color-scheme:dark){:root{--bg:#121614;--card:#1b211e;--tx:#e8eee9;--mu:#9aa69f;--bd:#33403a;--ac:#3fb678;--ac2:#1f3a2c;--hd:#232b27}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{display:flex;align-items:center;gap:12px;padding:12px 20px;border-bottom:1px solid var(--bd);background:var(--card);flex-wrap:wrap}
+header a{color:var(--ac);font-weight:700;text-decoration:none}header h1{font-size:18px;margin:0;flex:1}
+main{max-width:1100px;margin:0 auto;padding:18px 20px}
+.panel{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px;margin-bottom:14px}
+button,select{font:inherit;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:8px;padding:7px 12px;cursor:pointer}
+button.pri{background:var(--ac);border-color:var(--ac);color:#fff}button.on{border-color:var(--ac);background:var(--ac2)}
+#drop{border:2px dashed var(--ac);border-radius:14px;padding:34px 16px;text-align:center;background:var(--ac2);cursor:pointer}
+#drop.over{background:var(--card)}#drop b{font-size:18px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px}
+.mu{color:var(--mu);font-size:13px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px;margin:10px 0}
+.cd{border:1px solid var(--bd);border-radius:10px;padding:10px;background:var(--hd)}.cd b{font-size:22px;display:block;color:var(--ac)}
+.lg{padding:6px 0;border-bottom:1px dashed var(--bd);font-size:14px}
+.sc{overflow:auto;max-height:55vh;border:1px solid var(--bd);border-radius:8px;margin-top:10px}
+table.pv{border-collapse:collapse;font-size:13px}
+.pv th{background:var(--hd);color:var(--mu);font-weight:500;padding:2px 6px;border:1px solid var(--bd);position:sticky;left:0}
+.pv td{border:1px solid var(--bd);padding:3px 8px;white-space:nowrap}
+.pv td.n{text-align:right}.pv td.hd{background:var(--ac);color:#fff;font-weight:700;text-align:center}
+.pv td.tot{font-weight:700;background:var(--ac2);border-top:2px solid var(--ac)}
+.f-miss{background:#fff2cc!important;color:#333}.f-out{background:#fce4d6!important;color:#333}.f-fx{background:#ddebf7!important;color:#333}
+#res{display:none}
